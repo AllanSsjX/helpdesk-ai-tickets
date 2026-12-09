@@ -17,7 +17,7 @@ El modelo fue entrenado en Google Colab utilizando una red neuronal en Keras (`E
 
 ## Enlaces del Proyecto
 
-- **Aplicación en Producción (Streamlit):** [PENDIENTE - Pegar enlace de Streamlit](https://helpdesk-ai-allan.streamlit.app/)
+- **Aplicación en Producción (Streamlit):** [https://appdesk-ai-tickets-xkcvzjrpkjc3erxfbcbx4s.streamlit.app/](https://appdesk-ai-tickets-xkcvzjrpkjc3erxfbcbx4s.streamlit.app/)
 - **Notebook de Entrenamiento (Google Colab):** [Ver notebook en Google Colab](https://colab.research.google.com/drive/154P3OP2RmRF_1ZfLsEO79a_i2stSNvkQ?usp=sharing)
 - **Dataset Utilizado (Hugging Face):** [Banking77 (`mteb/banking77`)](https://huggingface.co/datasets/mteb/banking77)
 - **Repositorio en GitHub:** [https://github.com/AllanSsjX/helpdesk-ai-tickets](https://github.com/AllanSsjX/helpdesk-ai-tickets)
